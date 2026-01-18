@@ -25,6 +25,42 @@ npm start
 http://localhost:3000
 ```
 
+## Deploy to Vercel
+
+The easiest way to deploy this homepage is using Vercel:
+
+### Option 1: Deploy via Vercel Dashboard (Easiest)
+
+1. Go to [vercel.com](https://vercel.com) and sign up/login with your GitHub account
+2. Click "Add New Project"
+3. Import this GitHub repository
+4. Vercel will auto-detect the settings - just click "Deploy"
+5. Your homepage will be live in minutes!
+
+### Option 2: Deploy via Vercel CLI
+
+1. Install Vercel CLI:
+```bash
+npm install -g vercel
+```
+
+2. Login to Vercel:
+```bash
+vercel login
+```
+
+3. Deploy:
+```bash
+vercel
+```
+
+4. For production deployment:
+```bash
+vercel --prod
+```
+
+Vercel will provide you with a live URL where your homepage is accessible!
+
 ## Features
 
 - Auto-refreshes data every 5 minutes
