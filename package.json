@@ -1,0 +1,18 @@
+{
+  "name": "dad-homepage",
+  "version": "1.0.0",
+  "description": "Dynamic homepage with sports scores and dermatology news",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["homepage", "sports", "news"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "node-cache": "^5.1.2"
+  }
+}

@@ -1,1 +1,43 @@
-starting file
+# Dad's Daily Homepage
+
+A personalized homepage that displays:
+- Miami Heat basketball scores and schedule
+- Miami Marlins baseball scores and schedule
+- College Basketball Top 25 rankings
+- Latest dermatology news
+
+## Setup
+
+1. Install Node.js if you haven't already (https://nodejs.org/)
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the server:
+```bash
+npm start
+```
+
+4. Open your browser and go to:
+```
+http://localhost:3000
+```
+
+## Features
+
+- Auto-refreshes data every 5 minutes
+- Manual refresh button available
+- Clean, easy-to-read interface
+- Cached data to reduce API calls
+- Mobile-friendly responsive design
+
+## Customization
+
+To customize the content:
+- Edit `server.js` to add/modify API endpoints
+- Edit `public/index.html` to change the layout or add new sections
+- The port can be changed by setting the PORT environment variable
+
+Enjoy your personalized homepage!
